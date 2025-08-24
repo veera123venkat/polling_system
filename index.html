@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Election Voting System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🗳 Election Voting System</h1>
+    <p>Vote for your favorite candidate!</p>
+  </header>
+
+  <main>
+    <!-- Voting Section -->
+    <section id="vote-section">
+      <h2>Choose Your Candidate</h2>
+      <form id="vote-form">
+        <div class="candidate">
+          <img src="https://via.placeholder.com/100" alt="Candidate A">
+          <label><input type="radio" name="candidate" value="Candidate A"> Candidate A (Party Red)</label>
+        </div>
+
+        <div class="candidate">
+          <img src="https://via.placeholder.com/100" alt="Candidate B">
+          <label><input type="radio" name="candidate" value="Candidate B"> Candidate B (Party Blue)</label>
+        </div>
+
+        <div class="candidate">
+          <img src="https://via.placeholder.com/100" alt="Candidate C">
+          <label><input type="radio" name="candidate" value="Candidate C"> Candidate C (Independent)</label>
+        </div>
+
+        <button type="submit">Submit Vote</button>
+      </form>
+    </section>
+
+    <!-- Results Section -->
+    <section id="result-section" class="hidden">
+      <h2>Live Results</h2>
+      <canvas id="resultChart"></canvas>
+      <button onclick="resetVote()">🔄 Reset My Vote</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Election Voting Demo App</p>
+  </footer>
+
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
